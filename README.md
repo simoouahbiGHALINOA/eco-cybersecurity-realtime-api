@@ -461,9 +461,14 @@ NEXT to: Ghali and Noa
 
 <!-- Account verification: simoouahbiGHALINOA -->
 
+<!-- ECO-SYS PROFILE START -->
+## 🛡️ Cybersecurity Realtime Api
 
+**About 🎯:** Strict TypeScript realtime API for bounded alert, 📡 asset and incident observations. | ECO-SYS
 
+🔌 **Website:** [https://simoouahbighalinoa.github.io/eco-cybersecurity-realtime-api/](https://simoouahbighalinoa.github.io/eco-cybersecurity-realtime-api/)
 
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🧃
 
-
-
+🦉 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+<!-- ECO-SYS PROFILE END -->
